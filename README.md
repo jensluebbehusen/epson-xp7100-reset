@@ -128,3 +128,6 @@ Dieses Projekt steht unter der **MIT-Lizenz** und baut auf der hervorragenden Vo
 
 Veröffentlicht unter der [MIT License](LICENSE).
 Dieses Projekt steht in keinerlei Verbindung zur Seiko Epson Corporation. Die Nutzung erfolgt auf eigene Gefahr; Änderungen am Drucker-EEPROM sollten stets zusammen mit einer physischen Wartung des Resttintenkissens durchgeführt werden.
+
+## KI-Nutung bei der Erstellung
+Dieses Tool wurde mithilfe von KI-Unterstützung erstellt und anschließend am echten Epson XP-7100 unter Windows 11 erfolgreich getestet. Der Zähler wurde zurück gesetzt und der Drucker druckt wieder.
