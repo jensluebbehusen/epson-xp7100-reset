@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epson-xp7100-reset"
+version = "0.1.0"
+description = "USB Waste Ink Pad Counter Resetter (GUI & CLI) for Epson XP-7100 / XP-7105 / XP-7106 on Windows & Linux"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.txt"]
+requires-python = ">=3.9"
+keywords = ["epson", "xp-7100", "xp-7105", "xp-7106", "waste-ink", "reset", "usb", "d4", "eeprom"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware :: Hardware Drivers",
+]
+dependencies = [
+    "epson-usb>=0.1.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pyinstaller>=6.0",
+]
+pyusb = [
+    "pyusb>=1.2.1",
+]
+
+[project.scripts]
+xp7100-reset = "xp7100_reset.cli:run_cli"
+
+[project.gui-scripts]
+xp7100-reset-gui = "xp7100_reset.gui:launch_gui"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
